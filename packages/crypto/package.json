@@ -1,0 +1,29 @@
+{
+  "name": "@peerion/crypto",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Cryptographic utilities for Peerion (keys, encryption, signatures)",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["peerion", "crypto", "encryption", "signatures"],
+  "license": "MIT",
+  "dependencies": {
+    "@peerion/protocol": "workspace:*",
+    "@noble/ed25519": "^2.1.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
+

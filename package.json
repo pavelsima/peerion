@@ -1,0 +1,29 @@
+{
+  "name": "peerion",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Decentralized, end-to-end encrypted, Discord-style chat using GUN.js and Tauri",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/peerion"
+  },
+  "license": "MIT",
+  "scripts": {
+    "dev:desktop": "pnpm --filter @peerion/desktop-client tauri dev",
+    "dev:peer": "pnpm --filter @peerion/peer-node dev",
+    "build": "pnpm -r build",
+    "lint": "echo 'TODO: Add linting'",
+    "test": "echo 'TODO: Add tests'",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/node": "^20.10.5"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
+
